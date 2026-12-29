@@ -1,5 +1,8 @@
 # DBMS TASK 1 (WEEK 1)
 
+**Name:** Prasanna T
+**Register Number:** RCAS2025BCT053
+
 # REQUIREMENT SPECIFICATION DOCUMENT
 
 ## E-Commerce Order Management System

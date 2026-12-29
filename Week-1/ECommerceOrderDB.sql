@@ -1,5 +1,7 @@
 -- DBMS Task 1 (Week 1): E-Commerce Order Management System
 -- Customer Management module
+-- Name: Prasanna T
+-- Register Number: RCAS2025BCT053
 
 CREATE DATABASE ECommerceOrderDB;
 USE ECommerceOrderDB;
